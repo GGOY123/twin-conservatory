@@ -1,0 +1,11 @@
+{
+  "name": "twin-conservatory",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The Twin Conservatory - a spot-the-difference game rendered with canvas 2D.",
+  "scripts": {
+    "test": "node --test tests/differences.test.mjs",
+    "serve": "node serve.ts"
+  }
+}

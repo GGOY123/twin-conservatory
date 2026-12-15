@@ -1,0 +1,30 @@
+{
+  "game": "The Twin Conservatory",
+  "viewport": { "width": 1280, "height": 720 },
+  "shots": [
+    {
+      "file": "1-cover.jpg",
+      "url": "?shot=cover&seed=7",
+      "title": "Cover — Dawn Conservatory, 3 of 7 found",
+      "description": "Set 1 with four differences still to find, a x3 streak, 1:47 on the clock and the last find named in the bottom strip."
+    },
+    {
+      "file": "2-market.jpg",
+      "url": "?shot=market&seed=7",
+      "title": "Dusk Harbor Market — 4 of 9 found",
+      "description": "Set 2 under a minute, with the dashed hint ring pulsing around the next difference in both panels."
+    },
+    {
+      "file": "3-observatory.jpg",
+      "url": "?shot=observatory&seed=7",
+      "title": "Midnight Observatory — 6 of 11 found",
+      "description": "Set 3 at 2:12, five differences left, gold double-ring markers across both paintings."
+    },
+    {
+      "file": "4-complete.jpg",
+      "url": "?shot=complete&seed=7",
+      "title": "Set complete — 7 of 7, score 1560",
+      "description": "The set-complete card over a fully solved Dawn Conservatory: found count, time left, time bonus, score, accuracy and the Next set button."
+    }
+  ]
+}
